@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零生成元的空关系表也必须有停机结果",
+      "clause": "procedure",
+      "conclusion": "输出是实际有限面表，未将算法弱化为存在性",
+      "definitions": "自然数积与有限表可编码，要求全可计算",
+      "dependencies": "引理给五维复形，四面维数为四的边界面可枚举",
+      "hypotheses": "不提供群平凡性判据作为程序的前置输入",
+      "nonvacuity": "一生成元无关系时可要求实现无限循环群",
+      "quantifiers": "存在一个对全部有限表示使用的统一函数",
+      "scope_and_credit": "原文程序要求得到保留，无需计算同构证书",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一个四单形有边界故不通过闭流形检验",
+      "clause": "output",
+      "conclusion": "有限多个闭单形的并紧致，满足原文输出",
+      "definitions": "非负坐标总和为一且支撑在某一极大面上",
+      "dependencies": "反向柄分解的相对指标至少三，保持连通分支",
+      "hypotheses": "闭四维链接条件外另要求整体道路连通",
+      "nonvacuity": "平凡群可由标准四球面实现且连通",
+      "quantifiers": "每次输出的全部五点面和每一点的链接都受检",
+      "scope_and_credit": "闭连通版本有文献构造，足以给出紧致版本",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "越界字母当单位元，可有效删去冗余字母",
+      "clause": "all",
+      "conclusion": "每一种有限表示都可由合法编号和词表编码",
+      "definitions": "正负字母映到生成元及其逆后顺序相乘",
+      "dependencies": "自由群按全部关系的正规闭包作商",
+      "hypotheses": "只要求有限表示，群本身可有无限多个元素",
+      "nonvacuity": "空词给单位元，零生成元的自由群平凡",
+      "quantifiers": "全称表示变量独立于生成元和关系词的数目",
+      "scope_and_credit": "覆盖原文任意有限表示的群，未限制为有限群",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡和非平凡的群均用相同同构条件",
+      "clause": "group",
+      "conclusion": "同构直接比较基本群与所给表示定义的群",
+      "definitions": "基本群取几何实现上基点的自同态群",
+      "dependencies": "五维流形的边界包含诱导基本群同构",
+      "hypotheses": "道路连通使基点的改变只改变同构选择",
+      "nonvacuity": "一生成元无关系可检验非平凡输出要求",
+      "quantifiers": "对每个输出存在基点及一个乘法群同构",
+      "scope_and_credit": "构造不作平凡性判定，具备单列的数学内容",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a298f9a9e3b1320f6fd79410307d0bf4564979bc67512759af9cdb773e81f692",
+  "repository": "lean4human/L4H-20261216-111414-A6F5-EffectiveFourManifoldRealizationOfGroupPresentations",
+  "reviewer_operation": "site-review-Gvuek8cKUVLexdp8DnqBjQyspGxJj56ItNiw8bFd9f0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核查构造的全部输入输出。自然数和有限带符号词列表表示任意有限群表示。统一全可计算函数输出有限面表，闭性、道路连通性和某基点基本群同构均有明文要求。有限复形实现紧致，因而所得闭连通版本满足原文紧致要求。",
+  "source_digest": "8c5789e29a5a7fd6ae1d1d0cee31f723cca4cce3e26a078a77bc263763f13c32",
+  "target_id": "proposition"
+}
