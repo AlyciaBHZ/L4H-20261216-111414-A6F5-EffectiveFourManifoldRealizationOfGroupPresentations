@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "there is a procedure",
+      "id": "procedure",
+      "lean_fragment": "∃ f : Pres37161 → Code37161, Computable f",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "construct a compact 4-manifold",
+      "id": "output",
+      "lean_fragment": "closed37161 4 K ∧ PathConnectedSpace (space37161 K)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "any finitely presented",
+      "id": "all",
+      "lean_fragment": "∀ P, realizes37161 P (read37161 (f P))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "fundamental group",
+      "id": "group",
+      "lean_fragment": "FundamentalGroup (space37161 K) x ≃* PresentedGroup (rels37161 P)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5b24ab95035cbf481cf69e26fed69bf95a95734c",
+  "reading": {
+    "en": {
+      "contribution": "The construction transfers group decision problems to finite triangulations.",
+      "credit": "The Garden states the realization step explicitly. Friedl, Hirsch and Kegel construct a five-dimensional handlebody effectively and identify the fundamental group of its boundary.",
+      "motivation": "The procedure must also work when the input presents a nontrivial group.",
+      "statement": "A single algorithm takes any finite group presentation and outputs a triangulation of a closed connected four-manifold whose fundamental group is isomorphic to the presented group.",
+      "title": "Realizing a finite group presentation by a closed four-manifold"
+    },
+    "zh": {
+      "contribution": "该构造把群的判定问题转化为有限三角剖分上的判定问题。",
+      "credit": "原页明确提出实现步骤。Friedl、Hirsch 和 Kegel 给出有效构造五维柄体的方法，并说明其边界基本群与目标群同构。",
+      "motivation": "该程序也必须处理所表示的群非平凡的输入。",
+      "statement": "存在统一算法，对任意群的有限表示，输出一个闭连通四维流形的三角剖分，使其基本群同构于该表示定义的群。",
+      "title": "由有限表示构造具有指定基本群的闭四维流形"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-111414-A6F5-EffectiveFourManifoldRealizationOfGroupPresentations",
+  "review_scope": {
+    "boundary_cases": "Zero generators and empty relators are allowed. Indices outside the generator range decode as the identity. Deleting them is computable. Every finite presentation has a code with valid indices.",
+    "correspondence": {
+      "conclusion": "One total computable function returns facets for every presentation. The realization is path connected and its fundamental group at some point is isomorphic to the presented group. No computation of that isomorphism is asserted.",
+      "correspondence": "Lemma 2.5 produces a triangulated five-manifold with one zero-handle and the one- and two-handles of the presentation. Extract all four-faces incident to exactly one five-simplex. They triangulate its closed boundary. Turning the decomposition around gives relative handles of indices at least three, so inclusion of the boundary preserves components and induces an isomorphism on fundamental groups, as used in Lemma 2.6. The boundary is nonempty since the compact five-manifold embeds in Euclidean five-space. Path connectedness makes the choice of base point immaterial.",
+      "definitions": "A code is a list of lists of natural numbers naming facets. Order and repetitions disappear on decoding. Each facet has d+1 distinct vertices. For a vertex, remove it from each incident facet to get the link. Closedness requires a nonempty pure complex and sphere links at all vertices. A move exchanges the facets containing A for those containing B. Every other facet contains neither A nor B as a subset, so the link of A is exactly the boundary of B and B is absent. Swapping A and B reverses the move. Each simplicial relabeling extends on its finite support to a permutation of the naturals. Transport all later moves by the inverse permutation to absorb relabelings into the freely labeled endpoint. A letter with flag true denotes a generator and false denotes its inverse. PresentedGroup quotients the free group by the normal closure of the relators. Nonnegative coordinates supported on a facet and summing to one give its closed simplex. The union lies in a finite coordinate subspace of the product, with its usual topology.",
+      "hypotheses": "A presentation specifies a generator count and finitely many signed words as relators. The group may be infinite. Output a finite list of facets of a closed combinatorial four-manifold.",
+      "reviewer": "site-review-Gvuek8cKUVLexdp8DnqBjQyspGxJj56ItNiw8bFd9f0",
+      "scope": "This is a separate assertion from undecidability of triviality. A closed connected result suffices for the compact version. Finiteness applies to the presentation, with no restriction on the cardinality of the group.",
+      "source_statement": "A single algorithm takes any finite group presentation and outputs a triangulation of a closed connected four-manifold whose fundamental group is isomorphic to the presented group."
+    },
+    "dependencies": "Mathlib computability for products and lists, free and presented groups, the fundamental group of a topological space and finite simplicial data.",
+    "domains": "A presentation specifies a generator count and finitely many signed words as relators. The group may be infinite. Output a finite list of facets of a closed combinatorial four-manifold.",
+    "nonvacuity": "With one generator and no relators the target group is infinite cyclic. With zero generators it is trivial. No test for triviality is required.",
+    "preparer": "site-publication-5b24ab95035cbf481cf69e26fed69bf95a95734c",
+    "reviewer": "site-review-Gvuek8cKUVLexdp8DnqBjQyspGxJj56ItNiw8bFd9f0",
+    "source_sha256": "8c5789e29a5a7fd6ae1d1d0cee31f723cca4cce3e26a078a77bc263763f13c32",
+    "target_digest": "8ef85bc91d162d8d31ab46b53f11d1fa0c7e8b715bdd733f9f478ae823264c27"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)",
+      "Stefan Friedl",
+      "Tobias Hirsch",
+      "Marc Kegel"
+    ],
+    "locator": "Open Problem Garden, node 37161, Discussion, effective realization of finite presentations",
+    "path": "README.md",
+    "prior_credit": "The Garden states the realization step explicitly. Friedl, Hirsch and Kegel construct a five-dimensional handlebody effectively and identify the fundamental group of its boundary.",
+    "revision": "5b24ab95035cbf481cf69e26fed69bf95a95734c",
+    "sha256": "8c5789e29a5a7fd6ae1d1d0cee31f723cca4cce3e26a078a77bc263763f13c32"
+  },
+  "source_digest": "8c5789e29a5a7fd6ae1d1d0cee31f723cca4cce3e26a078a77bc263763f13c32",
+  "sources": {
+    "README.md": {
+      "sha256": "8c5789e29a5a7fd6ae1d1d0cee31f723cca4cce3e26a078a77bc263763f13c32"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.PresentedGroup\nimport Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup\nimport Mathlib.Topology.Instances.Real.Lemmas\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Algebra.Group.Defs\nimport Mathlib.Computability.RE\nimport Mathlib.Data.Finset.Union\nimport Mathlib.Data.Finset.Card\nimport Mathlib.Logic.Relation\n\nabbrev Facets37161 := Finset (Finset ℕ)\nabbrev Code37161 := List (List ℕ)\n\ndef read37161 (w : Code37161) : Facets37161 :=\n  (w.map List.toFinset).toFinset\n\ndef move37161 (d : ℕ) (K L : Facets37161) : Prop :=\n  ∃ (A B : Finset ℕ) (C : Facets37161),\n    A.Nonempty ∧ B.Nonempty ∧ Disjoint A B ∧ A.card + B.card = d + 2 ∧\n    (∀ t ∈ C, ¬ A ⊆ t ∧ ¬ B ⊆ t) ∧\n    K = C ∪ B.image (fun b => (A ∪ B).erase b) ∧\n    L = C ∪ A.image (fun a => (A ∪ B).erase a)\n\ndef sphere37161 (d : ℕ) (K : Facets37161) : Prop :=\n  ∃ s : Finset ℕ, s.card = d + 2 ∧\n    Relation.ReflTransGen (move37161 d) K (s.image fun v => s.erase v)\n\ndef closed37161 (d : ℕ) (K : Facets37161) : Prop :=\n  K.Nonempty ∧ (∀ t ∈ K, t.card = d + 1) ∧\n    ∀ v ∈ K.biUnion id, sphere37161 (d - 1)\n      ((K.filter fun t => v ∈ t).image fun t => t.erase v)\n\nabbrev Pres37161 := ℕ × List (List (ℕ × Bool))\n\ndef letter37161 (n : ℕ) (a : ℕ × Bool) : FreeGroup (Fin n) :=\n  if h : a.1 < n then\n    let x := FreeGroup.of (⟨a.1, h⟩ : Fin n)\n    if a.2 then x else x⁻¹\n  else 1\n\ndef rels37161 (P : Pres37161) : Set (FreeGroup (Fin P.1)) :=\n  {r | ∃ w ∈ P.2, r = (w.map (letter37161 P.1)).prod}\n\ndef space37161 (K : Facets37161) : Set (ℕ → ℝ) :=\n  {x | (∀ i, 0 ≤ x i) ∧ ∃ t ∈ K, (∀ i ∉ t, x i = 0) ∧ (∑ i ∈ t, x i) = 1}\n\ndef realizes37161 (P : Pres37161) (K : Facets37161) : Prop :=\n  closed37161 4 K ∧ PathConnectedSpace (space37161 K) ∧\n    ∃ x : space37161 K,\n      Nonempty (FundamentalGroup (space37161 K) x ≃* PresentedGroup (rels37161 P))\n\ndef wishpool_target_prop : Prop :=\n  ∃ f : Pres37161 → Code37161, Computable f ∧\n    ∀ P, realizes37161 P (read37161 (f P))",
+    "state": "preparing",
+    "target_digest": "8ef85bc91d162d8d31ab46b53f11d1fa0c7e8b715bdd733f9f478ae823264c27"
+  },
+  "target_id": "proposition"
+}
