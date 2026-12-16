@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111414-A6F5-EffectiveFourManifoldRealizationOfGroupPresentations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8ef85bc91d162d8d31ab46b53f11d1fa0c7e8b715bdd733f9f478ae823264c27",
+      "source": {
+        "revision": "5b24ab95035cbf481cf69e26fed69bf95a95734c",
+        "path": "README.md",
+        "sha256": "8c5789e29a5a7fd6ae1d1d0cee31f723cca4cce3e26a078a77bc263763f13c32",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Stefan Friedl",
+          "Tobias Hirsch",
+          "Marc Kegel"
+        ],
+        "locator": "Open Problem Garden, node 37161, Discussion, effective realization of finite presentations",
+        "prior_credit": "The Garden states the realization step explicitly. Friedl, Hirsch and Kegel construct a five-dimensional handlebody effectively and identify the fundamental group of its boundary."
+      },
+      "reading": {
+        "en": {
+          "statement": "A single algorithm takes any finite group presentation and outputs a triangulation of a closed connected four-manifold whose fundamental group is isomorphic to the presented group.",
+          "title": "Realizing a finite group presentation by a closed four-manifold",
+          "value": "The construction transfers group decision problems to finite triangulations."
+        },
+        "zh": {
+          "statement": "存在统一算法，对任意群的有限表示，输出一个闭连通四维流形的三角剖分，使其基本群同构于该表示定义的群。",
+          "title": "由有限表示构造具有指定基本群的闭四维流形",
+          "value": "该构造把群的判定问题转化为有限三角剖分上的判定问题。"
+        }
+      }
+    }
+  }
 }
